@@ -2,7 +2,7 @@
  "days": 30,
  "toleranceMWh": 0.1,
  "stepMW": 0.25,
- "fixedLimitMW": 89.57829707225356,
+ "fixedLimitMW": 89.28283642224014,
  "limits": {
   "moving": {
    "withoutStorageMW": 0,
@@ -78,10 +78,10 @@
      "energyMWh": 20,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 0.25,
+     "capacityModeMW": 0,
      "capacityModeResidualMWh": 0,
      "shaverMW": 0,
-     "shaverFullMW": 0.25,
+     "shaverFullMW": 0,
      "awareDaysOverAtShaverMW": []
     },
     {
@@ -90,10 +90,10 @@
      "energyMWh": 20,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 0.25,
+     "capacityModeMW": 0,
      "capacityModeResidualMWh": 0,
      "shaverMW": 0,
-     "shaverFullMW": 0.25,
+     "shaverFullMW": 0,
      "awareDaysOverAtShaverMW": []
     },
     {
@@ -102,36 +102,34 @@
      "energyMWh": 40,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 2.5,
-     "capacityModeResidualMWh": 0,
-     "shaverMW": 0.25,
-     "shaverFullMW": 2.5,
-     "awareDaysOverAtShaverMW": [
-      "2026-11-20"
-     ]
+     "capacityModeMW": 2.25,
+     "capacityModeResidualMWh": 0.005,
+     "shaverMW": 0,
+     "shaverFullMW": 2.25,
+     "awareDaysOverAtShaverMW": []
     },
     {
      "label": "10 MW, 8 h",
      "powerMW": 10,
      "energyMWh": 80,
-     "awareMW": 3.5,
+     "awareMW": 3.25,
      "awareResidualMWh": 0,
-     "capacityModeMW": 5.5,
-     "capacityModeResidualMWh": 0.066,
-     "shaverMW": 2.25,
-     "shaverFullMW": 5.5,
+     "capacityModeMW": 5,
+     "capacityModeResidualMWh": 0,
+     "shaverMW": 2,
+     "shaverFullMW": 5,
      "awareDaysOverAtShaverMW": []
     },
     {
      "label": "20 MW, 4 h",
      "powerMW": 20,
      "energyMWh": 80,
-     "awareMW": 1,
+     "awareMW": 0.75,
      "awareResidualMWh": 0,
-     "capacityModeMW": 5.5,
+     "capacityModeMW": 5,
      "capacityModeResidualMWh": 0,
-     "shaverMW": 2.25,
-     "shaverFullMW": 5.5,
+     "shaverMW": 2,
+     "shaverFullMW": 5,
      "awareDaysOverAtShaverMW": [
       "2026-11-23"
      ]
