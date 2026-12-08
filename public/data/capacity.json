@@ -1,5 +1,5 @@
 {
- "days": 29,
+ "days": 30,
  "toleranceMWh": 0.1,
  "stepMW": 0.25,
  "fixedLimitMW": 93.36588167719702,
@@ -49,10 +49,10 @@
      "energyMWh": 80,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 1.5,
-     "capacityModeResidualMWh": 0.001,
+     "capacityModeMW": 0,
+     "capacityModeResidualMWh": 0,
      "shaverMW": 0,
-     "shaverFullMW": 1.5,
+     "shaverFullMW": 0,
      "awareDaysOverAtShaverMW": []
     },
     {
@@ -61,10 +61,10 @@
      "energyMWh": 80,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 1.75,
+     "capacityModeMW": 0.75,
      "capacityModeResidualMWh": 0,
      "shaverMW": 0,
-     "shaverFullMW": 1.75,
+     "shaverFullMW": 0.5,
      "awareDaysOverAtShaverMW": []
     }
    ]
@@ -112,12 +112,12 @@
      "label": "10 MW, 8 h",
      "powerMW": 10,
      "energyMWh": 80,
-     "awareMW": 1,
+     "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 2.75,
-     "capacityModeResidualMWh": 0.045,
+     "capacityModeMW": 0,
+     "capacityModeResidualMWh": 0,
      "shaverMW": 0,
-     "shaverFullMW": 2.75,
+     "shaverFullMW": 0,
      "awareDaysOverAtShaverMW": []
     },
     {
@@ -126,10 +126,10 @@
      "energyMWh": 80,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 3,
+     "capacityModeMW": 0.5,
      "capacityModeResidualMWh": 0,
      "shaverMW": 0,
-     "shaverFullMW": 3,
+     "shaverFullMW": 0.25,
      "awareDaysOverAtShaverMW": []
     }
    ]
