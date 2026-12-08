@@ -1,1 +1,18 @@
-{}
+{
+  "normal|aware|charge|11-15": "The model charges the battery because prices average $21 per MWh and traffic index 0.58 shows slowing conditions. Grid draw is held to the 89.2 MW limit.",
+  "normal|aware|discharge|17-17": "The model discharges the battery because prices average $33 per MWh and traffic index 0.73 indicates a jam. The busiest hour drops from 82.3 to 75.7 MW.",
+  "normal|priceOnly|charge|13-14": "The model charges the battery because prices average $20 per MWh with traffic index 0.57 slowing. Grid draw reaches 97.7 MW, which is 8.5 MW over the limit.",
+  "normal|priceOnly|discharge|16-17": "The model discharges the battery because prices average $32 per MWh and traffic index reaches 0.70 in a jam. The busiest hour drops from 82.3 to 74.6 MW.",
+  "normal|clean|discharge|7-7": "The model discharges the model battery because prices average $29 per MWh during a jam with traffic index 0.66. The busiest hour drops from 79.7 to 76.2 MW.",
+  "normal|clean|charge|11-14": "The model charges the battery because prices average $21 per MWh and traffic index 0.58 is slowing. Grid draw is held to the 89.2 MW limit.",
+  "derate|aware|charge|0-6": "The model charges the battery because prices average $27 per MWh and traffic index 0.52 is slowing. Grid draw reaches 80.5 MW, 0.2 MW over the limit.",
+  "derate|aware|discharge|8-9": "The model discharges the battery because prices average $24 per MWh and traffic index 0.69 indicates a jam. The busiest hour drops from 87.9 to 83.6 MW, clearing 7.3 MWh of overload.",
+  "derate|aware|discharge|16-21": "The model discharges the battery because prices average $31 per MWh and traffic index 0.65 shows a jam. The busiest hour drops from 83.2 to 80.5 MW, clearing 11.7 MWh of overload.",
+  "derate|aware|charge|23-23": "The model charges the battery because prices average $28 per MWh and traffic index 0.50 is free flowing. Grid draw reaches 80.4 MW, 0.1 MW over the limit.",
+  "derate|priceOnly|charge|13-14": "The model charges the battery because prices average $20 per MWh with traffic index 0.57 slowing. Grid draw reaches 97.7 MW, 17.4 MW over the limit.",
+  "derate|priceOnly|discharge|16-17": "The model discharges the battery because prices average $32 per MWh and traffic index 0.70 indicates a jam. The busiest hour drops from 82.3 to 74.6 MW, clearing 3.3 MWh of overload.",
+  "derate|clean|charge|0-7": "The model charges the battery because prices average $27 per MWh and traffic index 0.54 is slowing. Grid draw reaches 80.4 MW, 0.1 MW over the limit.",
+  "derate|clean|discharge|8-9": "The model discharges the battery because prices average $24 per MWh and traffic index 0.69 is in a jam. The busiest hour drops from 87.9 to 83.6 MW, clearing 7.3 MWh of overload.",
+  "derate|clean|discharge|16-21": "The model discharges the battery because prices average $31 per MWh with traffic index 0.65 showing a jam. The busiest hour drops from 83.2 to 80.5 MW, clearing 11.7 MWh of overload.",
+  "derate|clean|charge|23-23": "The model charges the battery because prices average $28 per MWh and traffic index 0.50 is free flowing. Grid draw reaches 80.4 MW, 0.1 MW over the limit."
+}

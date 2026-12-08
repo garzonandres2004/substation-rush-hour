@@ -61,10 +61,10 @@
      "energyMWh": 80,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 0.75,
+     "capacityModeMW": 0.5,
      "capacityModeResidualMWh": 0,
      "shaverMW": 0,
-     "shaverFullMW": 0.5,
+     "shaverFullMW": 0.25,
      "awareDaysOverAtShaverMW": []
     }
    ]
@@ -127,9 +127,9 @@
      "awareMW": 0,
      "awareResidualMWh": 0,
      "capacityModeMW": 0.5,
-     "capacityModeResidualMWh": 0,
+     "capacityModeResidualMWh": 0.093,
      "shaverMW": 0,
-     "shaverFullMW": 0.25,
+     "shaverFullMW": 0,
      "awareDaysOverAtShaverMW": []
     }
    ]
