@@ -1,5 +1,5 @@
 {
- "days": 29,
+ "days": 30,
  "toleranceMWh": 0.1,
  "stepMW": 0.25,
  "fixedLimitMW": 93.23664560597358,
@@ -61,10 +61,10 @@
      "energyMWh": 80,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 0.75,
+     "capacityModeMW": 0,
      "capacityModeResidualMWh": 0,
      "shaverMW": 0,
-     "shaverFullMW": 0.25,
+     "shaverFullMW": 0,
      "awareDaysOverAtShaverMW": []
     }
    ]
