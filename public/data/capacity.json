@@ -1,8 +1,8 @@
 {
- "days": 30,
+ "days": 29,
  "toleranceMWh": 0.1,
  "stepMW": 0.25,
- "fixedLimitMW": 93.36588167719702,
+ "fixedLimitMW": 93.23664560597358,
  "limits": {
   "moving": {
    "withoutStorageMW": 0,
@@ -61,7 +61,7 @@
      "energyMWh": 80,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 0.5,
+     "capacityModeMW": 0.75,
      "capacityModeResidualMWh": 0,
      "shaverMW": 0,
      "shaverFullMW": 0.25,
@@ -126,8 +126,8 @@
      "energyMWh": 80,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 0.5,
-     "capacityModeResidualMWh": 0.093,
+     "capacityModeMW": 0.25,
+     "capacityModeResidualMWh": 0,
      "shaverMW": 0,
      "shaverFullMW": 0,
      "awareDaysOverAtShaverMW": []
