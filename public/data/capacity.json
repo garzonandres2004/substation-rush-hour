@@ -2,7 +2,7 @@
  "days": 30,
  "toleranceMWh": 0.1,
  "stepMW": 0.25,
- "fixedLimitMW": 93.23664560597358,
+ "fixedLimitMW": 92.76278001148765,
  "limits": {
   "moving": {
    "withoutStorageMW": 0,
@@ -126,7 +126,7 @@
      "energyMWh": 80,
      "awareMW": 0,
      "awareResidualMWh": 0,
-     "capacityModeMW": 0.25,
+     "capacityModeMW": 0,
      "capacityModeResidualMWh": 0,
      "shaverMW": 0,
      "shaverFullMW": 0,
