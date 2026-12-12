@@ -4,122 +4,122 @@
  "entries": {
   "normal|aware|charge|9-15": {
    "hash": "l09zwc",
-   "text": "From 9 AM to 4 PM, the battery charges 19 MWh because the price averages $21 per MWh and traffic is slowing with an index of 0.56. Grid draw peaks at 89.5 MW, staying 0.1 MW under the limit.",
+   "text": "From 9 AM to 4 PM, the battery charges 19 MWh because prices average $21 per MWh and traffic is slowing at an index of 0.56. Grid draw peaks at 89.5 MW, staying 0.1 MW under the limit.",
    "source": "gemini"
   },
   "normal|aware|discharge|18-19": {
    "hash": "1fjn0ba",
-   "text": "From 6 PM to 8 PM, the battery discharges 17 MWh because the price averages $41 per MWh and traffic is slowing with an index of 0.64. The busiest hour drops from 84.3 to 75.5 MW.",
+   "text": "From 6 PM to 8 PM, the battery discharges 17 MWh as prices average $41 per MWh and traffic slows with an index of 0.64. The busiest hour load drops from 84.3 to 75.5 MW.",
    "source": "gemini"
   },
   "normal|priceOnly|discharge|6-6": {
    "hash": "je9638",
-   "text": "At 6 AM, the battery discharges 5 MWh because the price averages $32 per MWh and traffic flows freely with an index of 0.48. The busiest hour drops from 75.8 to 70.6 MW.",
+   "text": "At 6 AM, the battery discharges 5 MWh while prices average $32 per MWh and traffic flows freely at an index of 0.48. The busiest hour load drops from 75.8 to 70.6 MW.",
    "source": "gemini"
   },
   "normal|priceOnly|discharge|8-8": {
    "hash": "1giotsd",
-   "text": "At 8 AM, the battery discharges 10 MWh because the price averages $32 per MWh and traffic is slowing with an index of 0.64. The busiest hour drops from 79.1 to 69.3 MW.",
+   "text": "At 8 AM, the battery discharges 10 MWh as prices average $32 per MWh and traffic slows with an index of 0.64. The busiest hour load drops from 79.1 to 69.3 MW.",
    "source": "gemini"
   },
   "normal|priceOnly|charge|10-13": {
    "hash": "ddk1j1",
-   "text": "From 10 AM to 2 PM, the battery charges 36 MWh because the price averages $20 per MWh and traffic is slowing with an index of 0.55. Grid draw reaches 98.4 MW, which is 8.8 MW over the limit.",
+   "text": "From 10 AM to 2 PM, the battery charges 36 MWh because prices average $20 per MWh and traffic slows at an index of 0.55. Grid draw reaches 98.4 MW, exceeding the limit by 8.8 MW.",
    "source": "gemini"
   },
   "normal|priceOnly|discharge|18-19": {
    "hash": "1fjn0ba",
-   "text": "From 6 PM to 8 PM, the battery discharges 17 MWh because the price averages $41 per MWh and traffic is slowing with an index of 0.64. The busiest hour drops from 84.3 to 75.5 MW.",
+   "text": "From 6 PM to 8 PM, the battery discharges 17 MWh as prices average $41 per MWh and traffic slows with an index of 0.64. The busiest hour load drops from 84.3 to 75.5 MW.",
    "source": "gemini"
   },
   "normal|clean|discharge|6-7": {
    "hash": "mw0h3i",
-   "text": "From 6 AM to 8 AM, the battery discharges 15 MWh because the price averages $31 per MWh and traffic flows freely with an index of 0.49. The busiest hour drops from 75.8 to 70.6 MW.",
+   "text": "From 6 AM to 8 AM, the battery discharges 15 MWh while prices average $31 per MWh and traffic flows freely at an index of 0.49. The busiest hour load drops from 75.8 to 70.6 MW.",
    "source": "gemini"
   },
   "normal|clean|charge|9-15": {
    "hash": "16gqhit",
-   "text": "From 9 AM to 4 PM, the battery charges 21 MWh because the price averages $21 per MWh and traffic is slowing with an index of 0.56. Grid draw peaks at 89.5 MW, staying 0.1 MW under the limit.",
+   "text": "From 9 AM to 4 PM, the battery charges 21 MWh because prices average $21 per MWh and traffic slows at an index of 0.56. Grid draw peaks at 89.5 MW, staying 0.1 MW under the limit.",
    "source": "gemini"
   },
   "normal|clean|discharge|23-23": {
    "hash": "11rwmxs",
-   "text": "At 11 PM, the battery discharges 4 MWh because the price averages $31 per MWh and traffic is slowing with an index of 0.58. The busiest hour drops from 79.9 to 76.2 MW.",
+   "text": "At 11 PM, the battery discharges 4 MWh as prices average $31 per MWh and traffic slows with an index of 0.58. The busiest hour load drops from 79.9 to 76.2 MW.",
    "source": "gemini"
   },
   "derate|aware|charge|0-1": {
    "hash": "dm9f1z",
-   "text": "From 12 AM to 2 AM, the battery charges 9 MWh because the price averages $29 per MWh and traffic flows freely with an index of 0.46. Grid draw peaks at 80.5 MW, staying 0.1 MW under the limit.",
+   "text": "From 12 AM to 2 AM, the battery charges 9 MWh because prices average $29 per MWh and traffic flows freely at an index of 0.46. Grid draw peaks at 80.5 MW, staying 0.1 MW under the limit.",
    "source": "gemini"
   },
   "derate|aware|charge|3-5": {
    "hash": "axc5jf",
-   "text": "From 3 AM to 6 AM, the battery charges 10 MWh because the price averages $29 per MWh and traffic flows freely with an index of 0.47. Grid draw is held to the 80.6 MW limit.",
+   "text": "From 3 AM to 6 AM, the battery charges 10 MWh while prices average $29 per MWh and traffic flows freely at an index of 0.47. Grid draw is held to the 80.6 MW limit.",
    "source": "gemini"
   },
   "derate|aware|discharge|15-21": {
    "hash": "95p69d",
-   "text": "From 3 PM to 10 PM, the battery discharges 18 MWh because the price averages $35 per MWh and traffic is slowing with an index of 0.62. The busiest hour drops from 85.9 to 81.5 MW, clearing 18.3 MWh of overload.",
+   "text": "From 3 PM to 10 PM, the battery discharges 18 MWh as prices average $35 per MWh and traffic slows with an index of 0.62. The busiest hour load drops from 85.9 to 81.5 MW.",
    "source": "gemini"
   },
   "derate|aware|charge|22-23": {
    "hash": "x92foq",
-   "text": "From 10 PM to 12 AM, the battery charges 2 MWh because the price averages $33 per MWh and traffic is slowing with an index of 0.57. Grid draw reaches 80.8 MW, which is 0.2 MW over the limit.",
+   "text": "From 10 PM to 12 AM, the battery charges 2 MWh because prices average $33 per MWh and traffic slows at an index of 0.57. Grid draw reaches 80.8 MW, exceeding the limit by 0.2 MW.",
    "source": "gemini"
   },
   "derate|priceOnly|discharge|6-6": {
    "hash": "je9638",
-   "text": "At 6 AM, the battery discharges 5 MWh because the price averages $32 per MWh and traffic flows freely with an index of 0.48. The busiest hour drops from 75.8 to 70.6 MW.",
+   "text": "At 6 AM, the battery discharges 5 MWh while prices average $32 per MWh and traffic flows freely at an index of 0.48. The busiest hour load drops from 75.8 to 70.6 MW.",
    "source": "gemini"
   },
   "derate|priceOnly|discharge|8-8": {
    "hash": "1giotsd",
-   "text": "At 8 AM, the battery discharges 10 MWh because the price averages $32 per MWh and traffic is slowing with an index of 0.64. The busiest hour drops from 79.1 to 69.3 MW.",
+   "text": "At 8 AM, the battery discharges 10 MWh as prices average $32 per MWh and traffic slows with an index of 0.64. The busiest hour load drops from 79.1 to 69.3 MW.",
    "source": "gemini"
   },
   "derate|priceOnly|charge|10-13": {
    "hash": "1sdbdwt",
-   "text": "From 10 AM to 2 PM, the battery charges 36 MWh because the price averages $20 per MWh and traffic is slowing with an index of 0.55. Grid draw reaches 98.4 MW, which is 17.8 MW over the limit.",
+   "text": "From 10 AM to 2 PM, the battery charges 36 MWh because prices average $20 per MWh and traffic slows at an index of 0.55. Grid draw reaches 98.4 MW, exceeding the limit by 17.8 MW.",
    "source": "gemini"
   },
   "derate|priceOnly|discharge|18-19": {
    "hash": "dltmxg",
-   "text": "From 6 PM to 8 PM, the battery discharges 17 MWh because the price averages $41 per MWh and traffic is slowing with an index of 0.64. The busiest hour drops from 84.3 to 75.5 MW, clearing 5.6 MWh of overload.",
+   "text": "From 6 PM to 8 PM, the battery discharges 17 MWh as prices average $41 per MWh and traffic slows with an index of 0.64. The busiest hour load drops from 84.3 to 75.5 MW.",
    "source": "gemini"
   },
   "derate|clean|charge|0-1": {
    "hash": "dm9f1z",
-   "text": "From 12 AM to 2 AM, the battery charges 9 MWh because the price averages $29 per MWh and traffic flows freely with an index of 0.46. Grid draw peaks at 80.5 MW, staying 0.1 MW under the limit.",
+   "text": "From 12 AM to 2 AM, the battery charges 9 MWh because prices average $29 per MWh and traffic flows freely at an index of 0.46. Grid draw peaks at 80.5 MW, staying 0.1 MW under the limit.",
    "source": "gemini"
   },
   "derate|clean|charge|3-5": {
    "hash": "1vp12ub",
-   "text": "From 3 AM to 6 AM, the battery charges 9 MWh because the price averages $29 per MWh and traffic flows freely with an index of 0.47. Grid draw is held to the 80.6 MW limit.",
+   "text": "From 3 AM to 6 AM, the battery charges 9 MWh while prices average $29 per MWh and traffic flows freely at an index of 0.47. Grid draw is held to the 80.6 MW limit.",
    "source": "gemini"
   },
   "derate|clean|charge|8-8": {
    "hash": "nr2m12",
-   "text": "At 8 AM, the battery charges 1 MWh because the price averages $32 per MWh and traffic is slowing with an index of 0.64. Grid draw peaks at 80.4 MW, staying 0.2 MW under the limit.",
+   "text": "At 8 AM, the battery charges 1 MWh because prices average $32 per MWh and traffic slows at an index of 0.64. Grid draw peaks at 80.4 MW, staying 0.2 MW under the limit.",
    "source": "gemini"
   },
   "derate|clean|discharge|9-9": {
    "hash": "1kuqn4l",
-   "text": "At 9 AM, the battery discharges 3 MWh because the price averages $21 per MWh and traffic is slowing with an index of 0.56. The busiest hour drops from 83.8 to 80.8 MW, clearing 3.0 MWh of overload.",
+   "text": "At 9 AM, the battery discharges 3 MWh as prices average $21 per MWh and traffic slows with an index of 0.56. The busiest hour load drops from 83.8 to 80.8 MW.",
    "source": "gemini"
   },
   "derate|clean|discharge|11-11": {
    "hash": "1y6t2pv",
-   "text": "At 11 AM, the battery discharges 1 MWh because the price averages $20 per MWh and traffic is slowing with an index of 0.59. The busiest hour drops from 87.2 to 85.8 MW, clearing 1.4 MWh of overload.",
+   "text": "At 11 AM, the battery discharges 1 MWh as prices average $20 per MWh and traffic slows with an index of 0.59. The busiest hour load drops from 87.2 to 85.8 MW.",
    "source": "gemini"
   },
   "derate|clean|discharge|16-21": {
    "hash": "2dlx63",
-   "text": "From 4 PM to 10 PM, the battery discharges 14 MWh because the price averages $37 per MWh and traffic is slowing with an index of 0.62. The busiest hour drops from 84.3 to 80.8 MW, clearing 13.8 MWh of overload.",
+   "text": "From 4 PM to 10 PM, the battery discharges 14 MWh as prices average $37 per MWh and traffic slows with an index of 0.62. The busiest hour load drops from 84.3 to 80.8 MW.",
    "source": "gemini"
   },
   "derate|clean|charge|22-23": {
    "hash": "x92foq",
-   "text": "From 10 PM to 12 AM, the battery charges 2 MWh because the price averages $33 per MWh and traffic is slowing with an index of 0.57. Grid draw reaches 80.8 MW, which is 0.2 MW over the limit.",
+   "text": "From 10 PM to 12 AM, the battery charges 2 MWh because prices average $33 per MWh and traffic slows at an index of 0.57. Grid draw reaches 80.8 MW, exceeding the limit by 0.2 MW.",
    "source": "gemini"
   }
  }
