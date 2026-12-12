@@ -2,7 +2,7 @@
  "days": 32,
  "toleranceMWh": 0.1,
  "stepMW": 0.25,
- "fixedLimitMW": 92.5473865594486,
+ "fixedLimitMW": 92.24583572659391,
  "limits": {
   "moving": {
    "withoutStorageMW": 0,
