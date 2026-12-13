@@ -1,5 +1,121 @@
 {
  "generatedBy": "Written by an AI model from the engine facts, then checked by code. The model explains. It does not decide.",
  "reportDate": "2026-12-13",
- "entries": {}
+ "entries": {
+  "normal|aware|charge|9-10": {
+   "hash": "17ppqf9",
+   "text": "Between 9 AM and 11 AM, the model charges the battery with 4 MWh of energy. This happens because the price averages $20 per MWh and traffic index 0.53 is slowing. Grid draw peaks at 89.8 MW, which is 0.2 MW under the limit.",
+   "source": "gemini"
+  },
+  "normal|aware|discharge|12-13": {
+   "hash": "62frif",
+   "text": "Between 12 PM and 2 PM, the model discharges the battery by 1 MWh. This occurs when the price averages $20 per MWh and traffic index 0.46 shows free flowing conditions. The busiest hour drops from 90.7 to 90.0 MW and clears 1.2 MWh of overload.",
+   "source": "gemini"
+  },
+  "normal|aware|charge|14-15": {
+   "hash": "oyze9b",
+   "text": "Between 2 PM and 4 PM, the model charges the battery with 4 MWh of energy. This takes place as the price averages $20 per MWh while traffic index 0.54 indicates slowing. Grid draw peaks at 89.8 MW, staying 0.2 MW under the limit.",
+   "source": "gemini"
+  },
+  "normal|aware|discharge|18-18": {
+   "hash": "1pp2emk",
+   "text": "At 6 PM, the model discharges the battery to release 6 MWh. This is chosen because the price averages $31 per MWh and traffic index 0.62 is slowing. The busiest hour drops from 84.2 to 78.6 MW.",
+   "source": "gemini"
+  },
+  "normal|priceOnly|discharge|0-1": {
+   "hash": "283q0",
+   "text": "Between 12 AM and 2 AM, the model discharges the battery by 15 MWh. This happens while the price averages $31 per MWh and traffic index 0.53 is slowing. The busiest hour drops from 80.4 to 74.7 MW.",
+   "source": "gemini"
+  },
+  "normal|priceOnly|charge|10-13": {
+   "hash": "19qlg57",
+   "text": "Between 10 AM and 2 PM, the model charges the battery with 36 MWh. This timing is chosen because the price averages $20 per MWh and traffic index 0.47 is free flowing. Grid draw reaches 100.5 MW, which is 10.6 MW over the limit.",
+   "source": "gemini"
+  },
+  "normal|priceOnly|discharge|20-20": {
+   "hash": "193ggky",
+   "text": "At 8 PM, the model discharges the battery to release 7 MWh. This is done when the price averages $31 per MWh and traffic index 0.57 is slowing. The busiest hour drops from 82.6 to 75.6 MW.",
+   "source": "gemini"
+  },
+  "normal|priceOnly|discharge|23-23": {
+   "hash": "sw5zxb",
+   "text": "At 11 PM, the model discharges the battery by 10 MWh. This happens because the price averages $31 per MWh and traffic index 0.44 is free flowing. The busiest hour drops from 77.7 to 67.8 MW.",
+   "source": "gemini"
+  },
+  "normal|clean|charge|8-10": {
+   "hash": "1oil391",
+   "text": "Between 8 AM and 11 AM, the model charges the battery with 11 MWh. This occurs when the price averages $22 per MWh and traffic index 0.54 is slowing. Grid draw peaks at 89.9 MW, resting 0.1 MW under the limit.",
+   "source": "gemini"
+  },
+  "normal|clean|discharge|12-13": {
+   "hash": "62frif",
+   "text": "Between 12 PM and 2 PM, the model discharges the battery by 1 MWh. This happens because the price averages $20 per MWh and traffic index 0.46 is free flowing. The busiest hour drops from 90.7 to 90.0 MW and clears 1.2 MWh of overload.",
+   "source": "gemini"
+  },
+  "normal|clean|charge|14-15": {
+   "hash": "oyze9b",
+   "text": "Between 2 PM and 4 PM, the model charges the battery with 4 MWh of energy. This is scheduled while the price averages $20 per MWh and traffic index 0.54 is slowing. Grid draw peaks at 89.8 MW, sitting 0.2 MW under the limit.",
+   "source": "gemini"
+  },
+  "normal|clean|discharge|18-18": {
+   "hash": "wlkxuo",
+   "text": "At 6 PM, the model discharges the battery by 2 MWh. This happens as the price averages $31 per MWh and traffic index 0.62 is slowing. The busiest hour drops from 84.2 to 82.3 MW.",
+   "source": "gemini"
+  },
+  "normal|clean|discharge|21-21": {
+   "hash": "1tapicf",
+   "text": "At 9 PM, the model discharges the battery to release 10 MWh. This is selected because the price averages $31 per MWh and traffic index 0.57 is slowing. The busiest hour drops from 82.8 to 72.9 MW.",
+   "source": "gemini"
+  },
+  "derate|aware|charge|0-7": {
+   "hash": "1jpr5ev",
+   "text": "Between 12 AM and 8 AM, the model charges the battery with 8 MWh. This happens because the price averages $29 per MWh and traffic index 0.51 is free flowing. Grid draw reaches 81.2 MW, which is 0.2 MW over the limit.",
+   "source": "gemini"
+  },
+  "derate|aware|discharge|16-21": {
+   "hash": "4yiss9",
+   "text": "Between 4 PM and 10 PM, the model discharges the battery by 10 MWh. This occurs while the price averages $31 per MWh and traffic index 0.59 is slowing. The busiest hour drops from 84.2 to 81.2 MW, and it clears 10.3 MWh of overload.",
+   "source": "gemini"
+  },
+  "derate|aware|charge|22-23": {
+   "hash": "1ixeezf",
+   "text": "Between 10 PM and 12 AM, the model charges the battery with 5 MWh. This is done because the price averages $31 per MWh and traffic index 0.48 is free flowing. Grid draw reaches 81.2 MW, staying 0.2 MW over the limit.",
+   "source": "gemini"
+  },
+  "derate|priceOnly|discharge|0-1": {
+   "hash": "283q0",
+   "text": "Between 12 AM and 2 AM, the model discharges the battery by 15 MWh. This happens while the price averages $31 per MWh and traffic index 0.53 is slowing. The busiest hour drops from 80.4 to 74.7 MW.",
+   "source": "gemini"
+  },
+  "derate|priceOnly|charge|10-13": {
+   "hash": "1bz2qp0",
+   "text": "Between 10 AM and 2 PM, the model charges the battery with 36 MWh. This happens because the price averages $20 per MWh and traffic index 0.47 is free flowing. Grid draw reaches 100.5 MW, running 19.6 MW over the limit.",
+   "source": "gemini"
+  },
+  "derate|priceOnly|discharge|20-20": {
+   "hash": "1tq6tm4",
+   "text": "At 8 PM, the model discharges the battery by 7 MWh. This occurs as the price averages $31 per MWh and traffic index 0.57 is slowing. The busiest hour drops from 82.6 to 75.6 MW and clears 1.6 MWh of overload.",
+   "source": "gemini"
+  },
+  "derate|priceOnly|discharge|23-23": {
+   "hash": "sw5zxb",
+   "text": "At 11 PM, the model discharges the battery to release 10 MWh. This happens because the price averages $31 per MWh and traffic index 0.44 is free flowing. The busiest hour drops from 77.7 to 67.8 MW.",
+   "source": "gemini"
+  },
+  "derate|clean|charge|0-7": {
+   "hash": "1jpr5ev",
+   "text": "Between 12 AM and 8 AM, the model charges the battery with 8 MWh. This is chosen because the price averages $29 per MWh and traffic index 0.51 is free flowing. Grid draw reaches 81.2 MW, which is 0.2 MW over the limit.",
+   "source": "gemini"
+  },
+  "derate|clean|discharge|16-21": {
+   "hash": "4yiss9",
+   "text": "Between 4 PM and 10 PM, the model discharges the battery by 10 MWh. This takes place when the price averages $31 per MWh and traffic index 0.59 is slowing. The busiest hour drops from 84.2 to 81.2 MW, clearing 10.3 MWh of overload.",
+   "source": "gemini"
+  },
+  "derate|clean|charge|22-23": {
+   "hash": "1ixeezf",
+   "text": "Between 10 PM and 12 AM, the model charges the battery with 5 MWh. This happens because the price averages $31 per MWh and traffic index 0.48 is free flowing. Grid draw reaches 81.2 MW, registering 0.2 MW over the limit.",
+   "source": "gemini"
+  }
+ }
 }
