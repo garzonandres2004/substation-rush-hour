@@ -3,113 +3,128 @@
  "reportDate": "2026-12-14",
  "entries": {
   "normal|aware|charge|2-3": {
-   "hash": "6fpyx1",
-   "text": "The model charges the battery with 19 MWh because prices average $29 per MWh and traffic is free flowing with an index of 0.48. Grid draw peaks at 89.0 MW, which is 1.6 MW under the limit.",
+   "hash": "15v95k6",
+   "text": "The model charges the battery to store 18 MWh of energy. This happens because the price averages $29 per MWh and traffic index 0.47 shows free flowing conditions. Grid draw peaks at 88.4 MW, which is 2.5 MW under the limit.",
    "source": "gemini"
   },
   "normal|aware|discharge|6-8": {
-   "hash": "1g70rln",
-   "text": "The model discharges 26 MWh as prices average $39 per MWh during traffic jams with an index of 0.66. The busiest hour load drops from 84.6 to 74.7 MW.",
+   "hash": "5ksqs4",
+   "text": "The model discharges 30 MWh from the battery. This happens because the price averages $39 per MWh and traffic index 0.64 shows slowing conditions. The busiest hour drops from 84.0 to 74.2 MW.",
    "source": "gemini"
   },
-  "normal|aware|discharge|10-14": {
-   "hash": "dn31ce",
-   "text": "The model discharges 6 MWh because prices average $26 per MWh and traffic slows with an index of 0.60. The busiest hour drops from 92.0 to 90.6 MW, clearing 5.2 MWh of overload.",
+  "normal|aware|charge|12-15": {
+   "hash": "oll1q6",
+   "text": "The model charges the battery to store 6 MWh of energy. This happens because the price averages $25 per MWh and traffic index 0.55 shows slowing conditions. Grid draw peaks at 90.7 MW, which is 0.1 MW under the limit.",
    "source": "gemini"
   },
-  "normal|aware|charge|22-23": {
-   "hash": "1nx9v52",
-   "text": "The model charges 16 MWh as prices average $29 per MWh and traffic is free flowing at an index of 0.48. Grid draw peaks at 90.5 MW, staying 0.1 MW under the limit.",
+  "normal|aware|charge|22-22": {
+   "hash": "98zwh3",
+   "text": "The model charges the battery to store 10 MWh of energy. This happens because the price averages $28 per MWh and traffic index 0.51 shows free flowing conditions. Grid draw peaks at 90.7 MW, which is 0.1 MW under the limit.",
    "source": "gemini"
   },
   "normal|priceOnly|discharge|7-8": {
-   "hash": "1i88u3j",
-   "text": "The model discharges 15 MWh because prices average $39 per MWh while traffic jams reach an index of 0.69. The busiest hour drops from 84.6 to 79.4 MW.",
+   "hash": "sl1r23",
+   "text": "The model discharges 15 MWh from the battery. This happens because the price averages $39 per MWh and traffic index 0.68 shows a jam. The busiest hour drops from 84.0 to 78.8 MW.",
    "source": "gemini"
   },
   "normal|priceOnly|charge|14-15": {
-   "hash": "1ts9kmc",
-   "text": "The model charges 20 MWh as prices average $24 per MWh and traffic slows with an index of 0.60. Grid draw reaches 101.5 MW, putting it 10.9 MW over the limit.",
+   "hash": "10j0pmn",
+   "text": "The model charges the battery to store 20 MWh of energy. This happens because the price averages $24 per MWh and traffic index 0.57 shows slowing conditions. Grid draw reaches 99.5 MW, which is 8.7 MW over the limit.",
    "source": "gemini"
   },
   "normal|priceOnly|discharge|16-16": {
-   "hash": "1ckq339",
-   "text": "The model discharges 2 MWh because the price averages $34 per MWh and traffic slows with an index of 0.61. The busiest hour drops from 83.8 to 81.4 MW.",
+   "hash": "fwqjde",
+   "text": "The model discharges 2 MWh from the battery. This happens because the price averages $34 per MWh and traffic index 0.57 shows slowing conditions. The busiest hour drops from 81.9 to 79.6 MW.",
    "source": "gemini"
   },
   "normal|clean|charge|8-9": {
-   "hash": "1o7k93h",
-   "text": "The model charges 7 MWh because prices average $35 per MWh during a traffic jam with an index of 0.72. Grid draw is held right to the 90.6 MW limit.",
+   "hash": "jcbyu2",
+   "text": "The model charges the battery to store 9 MWh of energy. This happens because the price averages $35 per MWh and traffic index 0.71 shows a jam. Grid draw peaks at 90.7 MW, which is 0.2 MW under the limit.",
    "source": "gemini"
   },
-  "normal|clean|discharge|10-14": {
-   "hash": "dn31ce",
-   "text": "The model discharges 6 MWh as prices average $26 per MWh and traffic slows to an index of 0.60. The busiest hour drops from 92.0 to 90.6 MW, clearing 5.2 MWh of overload.",
+  "normal|clean|charge|11-15": {
+   "hash": "ay565r",
+   "text": "The model charges the battery to store 6 MWh of energy. This happens because the price averages $25 per MWh and traffic index 0.56 shows slowing conditions. Grid draw peaks at 90.7 MW, which is 0.1 MW under the limit.",
    "source": "gemini"
   },
-  "normal|clean|charge|15-16": {
-   "hash": "oaua06",
-   "text": "The model charges 7 MWh because prices average $30 per MWh and traffic slows with an index of 0.60. Grid draw peaks at 90.4 MW, remaining 0.2 MW under the limit.",
+  "normal|clean|discharge|18-18": {
+   "hash": "o9pd7",
+   "text": "The model discharges 3 MWh from the battery. This happens because the price averages $32 per MWh and traffic index 0.58 shows slowing conditions. The busiest hour drops from 81.4 to 78.3 MW.",
    "source": "gemini"
   },
   "normal|clean|discharge|21-21": {
-   "hash": "k9vghq",
-   "text": "The model discharges 7 MWh as prices average $29 per MWh and traffic slows with an index of 0.57. The busiest hour drops from 83.6 to 76.8 MW.",
+   "hash": "18k5b0n",
+   "text": "The model discharges 10 MWh from the battery. This happens because the price averages $29 per MWh and traffic index 0.58 shows slowing conditions. The busiest hour drops from 83.7 to 73.8 MW.",
    "source": "gemini"
   },
-  "derate|aware|charge|0-7": {
-   "hash": "11nn7qa",
-   "text": "The model charges 16 MWh because prices average $32 per MWh and traffic slows with an index of 0.53. Grid draw reaches 81.7 MW, ending 0.2 MW over the reduced limit.",
+  "derate|aware|charge|0-6": {
+   "hash": "lgn24j",
+   "text": "The model charges the battery to store 19 MWh of energy. This happens because the price averages $31 per MWh and traffic index 0.49 shows free flowing conditions. Grid draw is held to the 81.8 MW limit.",
    "source": "gemini"
   },
-  "derate|aware|discharge|8-9": {
-   "hash": "1sdcrz9",
-   "text": "The model discharges 11 MWh as prices average $35 per MWh during a traffic jam with an index of 0.72. The busiest hour drops from 89.5 to 81.8 MW, clearing 10.6 MWh of overload.",
+  "derate|aware|discharge|8-11": {
+   "hash": "mknnsx",
+   "text": "The model discharges 19 MWh from the battery. This happens because the price averages $31 per MWh and traffic index 0.66 shows a jam. The busiest hour drops from 91.0 to 89.9 MW and clears 18.5 MWh of overload.",
    "source": "gemini"
   },
-  "derate|aware|discharge|16-21": {
-   "hash": "zzs6gc",
-   "text": "The model discharges 7 MWh because prices average $32 per MWh and traffic slows with an index of 0.59. The busiest hour drops from 83.8 to 83.1 MW, clearing 7.3 MWh of overload.",
+  "derate|aware|charge|17-18": {
+   "hash": "zc91j0",
+   "text": "The model charges the battery to store 2 MWh of energy. This happens because the price averages $32 per MWh and traffic index 0.59 shows slowing conditions. Grid draw reaches 82.0 MW, which is 0.2 MW over the limit.",
+   "source": "gemini"
+  },
+  "derate|aware|discharge|19-21": {
+   "hash": "1j9ed0n",
+   "text": "The model discharges 4 MWh from the battery. This happens because the price averages $32 per MWh and traffic index 0.60 shows slowing conditions. The busiest hour drops from 83.7 to 81.9 MW and clears 3.5 MWh of overload.",
    "source": "gemini"
   },
   "derate|aware|charge|22-23": {
-   "hash": "e4mb54",
-   "text": "The model charges 5 MWh as prices average $29 per MWh and traffic flows freely at an index of 0.48. Grid draw reaches 81.8 MW, ending 0.2 MW over the limit.",
+   "hash": "1k9etoo",
+   "text": "The model charges the battery to store 4 MWh of energy. This happens because the price averages $29 per MWh and traffic index 0.48 shows free flowing conditions. Grid draw reaches 81.9 MW, which is 0.2 MW over the limit.",
    "source": "gemini"
   },
   "derate|priceOnly|discharge|7-8": {
-   "hash": "1sjnhat",
-   "text": "The model discharges 15 MWh because prices average $39 per MWh during a traffic jam with an index of 0.69. The busiest hour drops from 84.6 to 79.4 MW, clearing 3.0 MWh of overload.",
+   "hash": "x1srar",
+   "text": "The model discharges 15 MWh from the battery. This happens because the price averages $39 per MWh and traffic index 0.68 shows a jam. The busiest hour drops from 84.0 to 78.8 MW and clears 2.3 MWh of overload.",
    "source": "gemini"
   },
   "derate|priceOnly|charge|14-15": {
-   "hash": "1w0qv65",
-   "text": "The model charges 20 MWh as prices average $24 per MWh and traffic slows with an index of 0.60. Grid draw reaches 101.5 MW, pushing it 19.9 MW over the limit.",
+   "hash": "1xiy7sg",
+   "text": "The model charges the battery to store 20 MWh of energy. This happens because the price averages $24 per MWh and traffic index 0.57 shows slowing conditions. Grid draw reaches 99.5 MW, which is 17.8 MW over the limit.",
    "source": "gemini"
   },
   "derate|priceOnly|discharge|16-16": {
-   "hash": "190u9rw",
-   "text": "The model discharges 2 MWh because prices average $34 per MWh and traffic slows with an index of 0.61. The busiest hour drops from 83.8 to 81.4 MW, clearing 2.2 MWh of overload.",
+   "hash": "15ejl7r",
+   "text": "The model discharges 2 MWh from the battery. This happens because the price averages $34 per MWh and traffic index 0.57 shows slowing conditions. The busiest hour drops from 81.9 to 79.6 MW and clears 0.2 MWh of overload.",
    "source": "gemini"
   },
   "derate|clean|charge|0-7": {
-   "hash": "11nn7qa",
-   "text": "The model charges 16 MWh as prices average $32 per MWh and traffic slows with an index of 0.53. Grid draw reaches 81.7 MW, finishing 0.2 MW over the limit.",
+   "hash": "giutpa",
+   "text": "The model charges the battery to store 19 MWh of energy. This happens because the price averages $32 per MWh and traffic index 0.51 shows free flowing conditions. Grid draw is held to the 81.8 MW limit.",
    "source": "gemini"
   },
   "derate|clean|discharge|8-9": {
-   "hash": "1c3im0b",
-   "text": "The model discharges 9 MWh because prices average $35 per MWh during a traffic jam with an index of 0.72. The busiest hour drops from 89.5 to 83.2 MW, clearing 9.1 MWh of overload.",
+   "hash": "8c0o5t",
+   "text": "The model discharges 9 MWh from the battery. This happens because the price averages $35 per MWh and traffic index 0.71 shows a jam. The busiest hour drops from 88.8 to 81.9 MW and clears 9.1 MWh of overload.",
    "source": "gemini"
   },
-  "derate|clean|discharge|16-21": {
-   "hash": "tv2h7b",
-   "text": "The model discharges 9 MWh as prices average $32 per MWh and traffic slows with an index of 0.59. The busiest hour drops from 83.8 to 81.7 MW, clearing 8.7 MWh of overload.",
+  "derate|clean|discharge|11-12": {
+   "hash": "1gly7ky",
+   "text": "The model discharges 9 MWh from the battery. This happens because the price averages $27 per MWh and traffic index 0.54 shows slowing conditions. The busiest hour drops from 90.1 to 88.8 MW and clears 9.4 MWh of overload.",
+   "source": "gemini"
+  },
+  "derate|clean|charge|17-18": {
+   "hash": "zc91j0",
+   "text": "The model charges the battery to store 2 MWh of energy. This happens because the price averages $32 per MWh and traffic index 0.59 shows slowing conditions. Grid draw reaches 82.0 MW, which is 0.2 MW over the limit.",
+   "source": "gemini"
+  },
+  "derate|clean|discharge|19-21": {
+   "hash": "1j9ed0n",
+   "text": "The model discharges 4 MWh from the battery. This happens because the price averages $32 per MWh and traffic index 0.60 shows slowing conditions. The busiest hour drops from 83.7 to 81.9 MW and clears 3.5 MWh of overload.",
    "source": "gemini"
   },
   "derate|clean|charge|22-23": {
-   "hash": "e4mb54",
-   "text": "The model charges 5 MWh because prices average $29 per MWh and traffic flows freely at an index of 0.48. Grid draw reaches 81.8 MW, ending 0.2 MW over the limit.",
+   "hash": "1k9etoo",
+   "text": "The model charges the battery to store 4 MWh of energy. This happens because the price averages $29 per MWh and traffic index 0.48 shows free flowing conditions. Grid draw reaches 81.9 MW, which is 0.2 MW over the limit.",
    "source": "gemini"
   }
  }
